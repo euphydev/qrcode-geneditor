@@ -10,6 +10,8 @@
   --line: #dbdbd5;
   --accent: #2f5d9f;
   --accent-ink: #ffffff;
+  --ok: #2f7d4f;
+  --warn: #b6752d;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -21,6 +23,8 @@
     --line: #2b2d31;
     --accent: #7fb0ec;
     --accent-ink: #0a0e14;
+    --ok: #6fbf94;
+    --warn: #d9a35c;
   }
 }
 

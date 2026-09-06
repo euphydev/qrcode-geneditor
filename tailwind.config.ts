@@ -16,6 +16,8 @@ export default {
         line: "var(--line)",
         accent: "var(--accent)",
         "accent-ink": "var(--accent-ink)",
+        ok: "var(--ok)",
+        warn: "var(--warn)",
       },
       fontFamily: {
         sans: ["var(--font-plex-sans)"],

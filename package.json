@@ -9,8 +9,10 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "jsqr": "^1.4.0",
+    "jszip": "^3.10.1",
     "next": "15.5.25",
-    "qrcode": "^1.5.4",
+    "qr-code-styling": "^1.9.2",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
@@ -19,7 +21,6 @@
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "@types/qrcode": "^1.5.4",
     "eslint": "^9",
     "eslint-config-next": "15.5.25",
     "postcss": "^8",
