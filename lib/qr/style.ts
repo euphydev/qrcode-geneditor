@@ -67,6 +67,12 @@ export const DEFAULT_STYLE: StyleState = {
   margin: 2,
 };
 
+// qr-code-styling keeps only the low byte of each character, which corrupts
+// non-ASCII text. Pass it a binary string holding one UTF-8 byte per character.
+function toUtf8BinaryString(value: string): string {
+  return Array.from(new TextEncoder().encode(value), (byte) => String.fromCharCode(byte)).join('');
+}
+
 export function buildQrOptions(data: string, style: StyleState): Options {
   const dotsOptions: Options['dotsOptions'] = style.useGradient
     ? {
@@ -84,7 +90,7 @@ export function buildQrOptions(data: string, style: StyleState): Options {
 
   return {
     type: 'canvas',
-    data,
+    data: toUtf8BinaryString(data),
     width: style.size,
     height: style.size,
     margin: style.margin,
